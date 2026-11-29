@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local data: dataset, generated splits, downloaded weights and third-party code
+data/
+*.npz
+*.zip
+*.tar
+*.tar.*
+*.pth.tar
+
+# Intermediate checkpoints written during training
+best_state_*.pth

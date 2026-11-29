@@ -1,0 +1,7 @@
+torch>=2.1
+numpy
+scikit-image
+matplotlib
+jupyter
+ipykernel
+timm  # only needed for the SwinIR comparison
