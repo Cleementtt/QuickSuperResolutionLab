@@ -4,7 +4,7 @@ Fast single-image super-resolution (x4): upsample 32x32 patches to 128x128 while
 
 Lab 7 of the course "Deep Learning & its applications" at TCD.
 
-![Bicubic vs model vs ground truth](one_prediction.png)
+![Bicubic vs model vs ground truth](one_prediction.png) 
 
 ## Model
 `SuperResolutionModel` ([models.py](models.py)) is a small residual CNN (~0.94M parameters):
